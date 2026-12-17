@@ -1,6 +1,6 @@
 {
- "updated": "2026-12-17T01:23+00:00",
- "count": 3761,
+ "updated": "2026-12-17T07:43+00:00",
+ "count": 3760,
  "stats": {
   "posts": 100,
   "with_prices": 67,
@@ -14,7 +14,7 @@
    "region": "EU",
    "note": "",
    "price": 1900,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -22,7 +22,7 @@
    "region": "",
    "note": "",
    "price": 2600,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -30,7 +30,7 @@
    "region": "",
    "note": "",
    "price": 4500,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -38,7 +38,7 @@
    "region": "",
    "note": "",
    "price": 5200,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -46,15 +46,183 @@
    "region": "",
    "note": "",
    "price": 4400,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
    "name": "Зарядка Apple MagSafe (2м) 25w",
    "region": "",
    "note": "",
-   "price": 5400,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "price": 5100,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple Power Adapter 35W Dual USB-C Port MW2K3",
+   "region": "RU",
+   "note": "",
+   "price": 5200,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple Power Adapter 35W Dual USB-C Port MNWM3",
+   "region": "US",
+   "note": "",
+   "price": 4700,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple Power Adapter 96W USB-C MX0J2",
+   "region": "US",
+   "note": "",
+   "price": 7300,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple Power Adapter 140W USB-C MLYU3",
+   "region": "US",
+   "note": "",
+   "price": 8800,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "MagSafe Charger 1m 2025г MGD74",
+   "region": "",
+   "note": "",
+   "price": 4700,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "MagSafe Charger 2m 2025г MGDM4",
+   "region": "",
+   "note": "",
+   "price": 5100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Кабель Apple (плетёный) USB-C / USB-C, 1м, 60W белый",
+   "region": "",
+   "note": "",
+   "price": 2100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Кабель Apple (плетёный) USB-C / USB-C, 2м, 160W белый",
+   "region": "",
+   "note": "",
+   "price": 2600,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple кабель USB-C to MagSafe 3 Silver 2m MLYV3",
+   "region": "",
+   "note": "",
+   "price": 4200,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple кабель USB-C to MagSafe 3 Midnight 2m MPL43",
+   "region": "",
+   "note": "",
+   "price": 5700,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple кабель USB-C to MagSafe 3 Space Gray 2m MPL23",
+   "region": "",
+   "note": "",
+   "price": 5700,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple Watch Magnetic Charger USB C",
+   "region": "",
+   "note": "",
+   "price": 4200,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "MagSafe Battery Case iPhone Air",
+   "region": "",
+   "note": "",
+   "price": 10000,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple MagSafe Duo MHXF3",
+   "region": "",
+   "note": "",
+   "price": 10900,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "MacBook Pro 16 Leather Sleeve",
+   "region": "",
+   "note": "",
+   "price": 20600,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Nikon FTZ II Mount Adapter",
+   "region": "",
+   "note": "",
+   "price": 15500,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Внешний накопитель MagSafe SanDisk Creator Phone SSD (1 ТБ)",
+   "region": "",
+   "note": "",
+   "price": 22200,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Внешний накопитель MagSafe SanDisk Creator Phone SSD (2 ТБ)",
+   "region": "",
+   "note": "",
+   "price": 29400,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 128 ГБ (U3, V30, A2) с адаптером",
+   "region": "",
+   "note": "",
+   "price": 8300,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 256 ГБ (U3, V30, A2) с адаптером",
+   "region": "",
+   "note": "",
+   "price": 9800,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 512 ГБ (U3, V30, A2) с адаптером",
+   "region": "",
+   "note": "",
+   "price": 15700,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -434,126 +602,6 @@
   },
   {
    "category": "Чехлы и аксессуары",
-   "name": "Apple Power Adapter 35W Dual USB-C Port MW2K3",
-   "region": "RU",
-   "note": "",
-   "price": 5200,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple Power Adapter 35W Dual USB-C Port MNWM3",
-   "region": "US",
-   "note": "",
-   "price": 4700,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple Power Adapter 96W USB-C MX0J2",
-   "region": "US",
-   "note": "",
-   "price": 7300,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple Power Adapter 140W USB-C MLYU3",
-   "region": "US",
-   "note": "",
-   "price": 8800,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "MagSafe Charger 1m 2025г MGD74",
-   "region": "",
-   "note": "",
-   "price": 4700,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "MagSafe Charger 2m 2025г MGDM4",
-   "region": "",
-   "note": "",
-   "price": 5100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Кабель Apple (плетёный) USB-C / USB-C, 1м, 60W белый",
-   "region": "",
-   "note": "",
-   "price": 2100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Кабель Apple (плетёный) USB-C / USB-C, 2м, 160W белый",
-   "region": "",
-   "note": "",
-   "price": 2600,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple кабель USB-C to MagSafe 3 Silver 2m MLYV3",
-   "region": "",
-   "note": "",
-   "price": 4200,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple кабель USB-C to MagSafe 3 Midnight 2m MPL43",
-   "region": "",
-   "note": "",
-   "price": 5700,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple кабель USB-C to MagSafe 3 Space Gray 2m MPL23",
-   "region": "",
-   "note": "",
-   "price": 5700,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple Watch Magnetic Charger USB C",
-   "region": "",
-   "note": "",
-   "price": 4200,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "MagSafe Battery Case iPhone Air",
-   "region": "",
-   "note": "",
-   "price": 10000,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple MagSafe Duo MHXF3",
-   "region": "",
-   "note": "",
-   "price": 10900,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "MacBook Pro 16 Leather Sleeve",
-   "region": "",
-   "note": "",
-   "price": 20600,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
    "name": "S10 42 Slate Titanium (без ремешка)",
    "region": "QA",
    "note": "",
@@ -695,54 +743,6 @@
    "note": "",
    "price": 3100,
    "updated": "2026-12-16T16:42:41+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Nikon FTZ II Mount Adapter",
-   "region": "",
-   "note": "",
-   "price": 15500,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Внешний накопитель MagSafe SanDisk Creator Phone SSD (1 ТБ)",
-   "region": "",
-   "note": "",
-   "price": 22200,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Внешний накопитель MagSafe SanDisk Creator Phone SSD (2 ТБ)",
-   "region": "",
-   "note": "",
-   "price": 29400,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 128 ГБ (U3, V30, A2) с адаптером",
-   "region": "",
-   "note": "",
-   "price": 8300,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 256 ГБ (U3, V30, A2) с адаптером",
-   "region": "",
-   "note": "",
-   "price": 9800,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Карта памяти SanDisk Extreme Pro microSDXC UHS-I 512 ГБ (U3, V30, A2) с адаптером",
-   "region": "",
-   "note": "",
-   "price": 15700,
-   "updated": "2026-12-16T16:41:29+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -1170,6 +1170,134 @@
   },
   {
    "category": "Аксессуары Apple",
+   "name": "EarPods с разъёмом USB-C",
+   "region": "",
+   "note": "",
+   "price": 3100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Pencil",
+   "region": "",
+   "note": "USB-C",
+   "price": 7300,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Apple Pencil Pro",
+   "region": "",
+   "note": "",
+   "price": 10900,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Apple Pencil 2",
+   "region": "",
+   "note": "",
+   "price": 7600,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "AirTag (2026)",
+   "region": "",
+   "note": "",
+   "price": 3700,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "AirTag (2026) 4 pack",
+   "region": "",
+   "note": "",
+   "price": 8800,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Mouse Black USB-C",
+   "region": "",
+   "note": "",
+   "price": 9600,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Mouse White USB-C",
+   "region": "",
+   "note": "",
+   "price": 8100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Apple TV Siri Remote MW5G3",
+   "region": "",
+   "note": "",
+   "price": 8800,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Trackpad White MXK93",
+   "region": "US",
+   "note": "",
+   "price": 14000,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Trackpad Black MXKA3",
+   "region": "US",
+   "note": "",
+   "price": 13600,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Keyboard Touch ID USB-C White MXCK3",
+   "region": "US",
+   "note": "",
+   "price": 17000,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Keyboard Touch ID Numeric USB-C Black MXK83",
+   "region": "US",
+   "note": "",
+   "price": 20500,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "Magic Keyboard Touch ID Numeric USB-C White MXK73",
+   "region": "US",
+   "note": "",
+   "price": 20500,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "⌨ Magic Keyboard Touch ID Numeric White USB-C(MXK73)",
+   "region": "",
+   "note": "",
+   "price": 17000,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
+   "name": "⌨ Magic TrackPad Silver (MK2D3)",
+   "region": "",
+   "note": "",
+   "price": 11900,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Аксессуары Apple",
    "name": "Magic Mouse Black USB-C",
    "region": "US",
    "note": "",
@@ -1191,54 +1319,6 @@
    "note": "",
    "price": 12900,
    "updated": "2026-12-16T16:54:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Keyboard Touch ID USB-C White MXCK3",
-   "region": "US",
-   "note": "",
-   "price": 17600,
-   "updated": "2026-12-16T16:54:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Keyboard Touch ID Numeric USB-C Black MXK83",
-   "region": "US",
-   "note": "",
-   "price": 22700,
-   "updated": "2026-12-16T16:54:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Keyboard Touch ID Numeric USB-C White MXK73",
-   "region": "US",
-   "note": "",
-   "price": 21200,
-   "updated": "2026-12-16T16:54:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Pencil",
-   "region": "",
-   "note": "USB-C",
-   "price": 7300,
-   "updated": "2026-12-16T16:53:42+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Apple Pencil Pro",
-   "region": "",
-   "note": "",
-   "price": 10900,
-   "updated": "2026-12-16T16:53:42+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Apple Pencil 2",
-   "region": "",
-   "note": "",
-   "price": 7600,
-   "updated": "2026-12-16T16:53:42+00:00"
   },
   {
    "category": "Аксессуары Apple",
@@ -1271,86 +1351,6 @@
    "note": "",
    "price": 33000,
    "updated": "2026-12-16T16:53:15+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "EarPods с разъёмом USB-C",
-   "region": "",
-   "note": "",
-   "price": 3100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "AirTag (2026)",
-   "region": "",
-   "note": "",
-   "price": 3700,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "AirTag (2026) 4 pack",
-   "region": "",
-   "note": "",
-   "price": 8800,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Mouse Black USB-C",
-   "region": "",
-   "note": "",
-   "price": 9600,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Mouse White USB-C",
-   "region": "",
-   "note": "",
-   "price": 8100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Apple TV Siri Remote MW5G3",
-   "region": "",
-   "note": "",
-   "price": 8800,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Trackpad White MXK93",
-   "region": "US",
-   "note": "",
-   "price": 14000,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "Magic Trackpad Black MXKA3",
-   "region": "US",
-   "note": "",
-   "price": 13600,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "⌨ Magic Keyboard Touch ID Numeric White USB-C(MXK73)",
-   "region": "",
-   "note": "",
-   "price": 17000,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Аксессуары Apple",
-   "name": "⌨ Magic TrackPad Silver (MK2D3)",
-   "region": "",
-   "note": "",
-   "price": 11900,
-   "updated": "2026-12-16T16:52:41+00:00"
   },
   {
    "category": "Аксессуары Apple",
@@ -1415,6 +1415,374 @@
    "note": "",
    "price": 34600,
    "updated": "2026-12-16T12:53:51+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16E 128 Black",
+   "region": "US",
+   "note": "",
+   "price": 47900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16E 256 Black",
+   "region": "CN",
+   "note": "",
+   "price": 58700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16E 512 Black",
+   "region": "HK",
+   "note": "",
+   "price": 64400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16E 512 White",
+   "region": "HK",
+   "note": "",
+   "price": 64400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 Teal",
+   "region": "IN",
+   "note": "",
+   "price": 64800,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 Teal",
+   "region": "US",
+   "note": "",
+   "price": 62400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 Black",
+   "region": "IN",
+   "note": "",
+   "price": 64900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 Pink",
+   "region": "IN",
+   "note": "",
+   "price": 65900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 White",
+   "region": "IN",
+   "note": "",
+   "price": 64900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 128 Ultramarine",
+   "region": "IN",
+   "note": "",
+   "price": 64900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 128 Black",
+   "region": "IN",
+   "note": "",
+   "price": 71100,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 128 Pink",
+   "region": "IN",
+   "note": "",
+   "price": 71100,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 128 White",
+   "region": "IN",
+   "note": "",
+   "price": 70600,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 128 Ultramarine",
+   "region": "IN",
+   "note": "",
+   "price": 70600,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 128 Teal",
+   "region": "IN",
+   "note": "",
+   "price": 71100,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 256 White",
+   "region": "IN",
+   "note": "",
+   "price": 76800,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 256 Black",
+   "region": "IN",
+   "note": "",
+   "price": 76300,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 256 Teal",
+   "region": "IN",
+   "note": "",
+   "price": 76800,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 256 Ultramarine",
+   "region": "IN",
+   "note": "",
+   "price": 79400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 256 Pink",
+   "region": "IN",
+   "note": "",
+   "price": 80900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 512 Black",
+   "region": "US",
+   "note": "",
+   "price": 80400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 512 White",
+   "region": "IN",
+   "note": "",
+   "price": 92200,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Plus 512 Ultramarine",
+   "region": "IN",
+   "note": "",
+   "price": 91700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Desert",
+   "region": "CN",
+   "note": "",
+   "price": 89700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 White",
+   "region": "CN",
+   "note": "",
+   "price": 87600,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Black eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 74700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Black eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 76300,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 White eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 74700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 White eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 76300,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Natural eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 74700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Natural eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 76300,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Desert eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 74700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 128 Desert eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 76300,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 Black eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 80900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 Black eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 82400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 White eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 80900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 White eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 82400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 Natural eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 80900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 Natural eSim CPO (Ориг. упаковка)",
+   "region": "US",
+   "note": "",
+   "price": 82400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro 256 Desert eSim CPO",
+   "region": "US",
+   "note": "",
+   "price": 80900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro Max 256 Dezert",
+   "region": "IN",
+   "note": "",
+   "price": 98900,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro Max 256 White",
+   "region": "US",
+   "note": "",
+   "price": 98400,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro Max 256 Black CPO",
+   "region": "HK",
+   "note": "",
+   "price": 89700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro Max 256 White CPO",
+   "region": "HK",
+   "note": "",
+   "price": 89700,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Pro Max 512 White",
+   "region": "HK",
+   "note": "2sim",
+   "price": 126200,
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "iPhone",
+   "name": "iPhone 16 Prо Maх 512 Natural",
+   "region": "US",
+   "note": "",
+   "price": 111800,
+   "updated": "2026-12-17T07:19:29+00:00"
   },
   {
    "category": "iPhone",
@@ -2255,382 +2623,6 @@
    "note": "eSIM",
    "price": 112300,
    "updated": "2026-12-16T18:47:14+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16E 128 Black",
-   "region": "US",
-   "note": "",
-   "price": 47900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16E 256 Black",
-   "region": "CN",
-   "note": "",
-   "price": 58700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16E 256 White",
-   "region": "CN",
-   "note": "",
-   "price": 59700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16E 512 Black",
-   "region": "HK",
-   "note": "",
-   "price": 64400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16E 512 White",
-   "region": "HK",
-   "note": "",
-   "price": 64400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 Teal",
-   "region": "IN",
-   "note": "",
-   "price": 64800,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 Teal",
-   "region": "US",
-   "note": "",
-   "price": 62400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 Black",
-   "region": "IN",
-   "note": "",
-   "price": 64900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 Pink",
-   "region": "IN",
-   "note": "",
-   "price": 65900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 White",
-   "region": "IN",
-   "note": "",
-   "price": 64900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 128 Ultramarine",
-   "region": "IN",
-   "note": "",
-   "price": 64900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 128 Black",
-   "region": "IN",
-   "note": "",
-   "price": 71100,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 128 Pink",
-   "region": "IN",
-   "note": "",
-   "price": 71100,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 128 White",
-   "region": "IN",
-   "note": "",
-   "price": 70600,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 128 Ultramarine",
-   "region": "IN",
-   "note": "",
-   "price": 70600,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 128 Teal",
-   "region": "IN",
-   "note": "",
-   "price": 71100,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 256 White",
-   "region": "IN",
-   "note": "",
-   "price": 76800,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 256 Black",
-   "region": "IN",
-   "note": "",
-   "price": 76300,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 256 Teal",
-   "region": "IN",
-   "note": "",
-   "price": 76800,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 256 Ultramarine",
-   "region": "IN",
-   "note": "",
-   "price": 79400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 256 Pink",
-   "region": "IN",
-   "note": "",
-   "price": 80900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 512 Black",
-   "region": "US",
-   "note": "",
-   "price": 80400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 512 White",
-   "region": "IN",
-   "note": "",
-   "price": 92200,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Plus 512 Ultramarine",
-   "region": "IN",
-   "note": "",
-   "price": 91700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Desert",
-   "region": "CN",
-   "note": "",
-   "price": 89700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 White",
-   "region": "CN",
-   "note": "",
-   "price": 87600,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Black eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 74700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Black eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 76300,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 White eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 74700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 White eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 76300,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Natural eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 74700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Natural eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 76300,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Desert eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 74700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 128 Desert eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 76300,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 Black eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 80900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 Black eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 82400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 White eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 80900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 White eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 82400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 Natural eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 80900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 Natural eSim CPO (Ориг. упаковка)",
-   "region": "US",
-   "note": "",
-   "price": 82400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro 256 Desert eSim CPO",
-   "region": "US",
-   "note": "",
-   "price": 80900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro Max 256 Dezert",
-   "region": "IN",
-   "note": "",
-   "price": 98900,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro Max 256 White",
-   "region": "US",
-   "note": "",
-   "price": 98400,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro Max 256 Black CPO",
-   "region": "HK",
-   "note": "",
-   "price": 89700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro Max 256 White CPO",
-   "region": "HK",
-   "note": "",
-   "price": 89700,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Pro Max 512 White",
-   "region": "HK",
-   "note": "2sim",
-   "price": 126200,
-   "updated": "2026-12-16T18:46:06+00:00"
-  },
-  {
-   "category": "iPhone",
-   "name": "iPhone 16 Prо Maх 512 Natural",
-   "region": "US",
-   "note": "",
-   "price": 111800,
-   "updated": "2026-12-16T18:46:06+00:00"
   },
   {
    "category": "iPhone",
@@ -5686,7 +5678,7 @@
    "region": "US",
    "note": "",
    "price": 33500,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5694,7 +5686,7 @@
    "region": "US",
    "note": "",
    "price": 44300,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5702,7 +5694,7 @@
    "region": "US",
    "note": "",
    "price": 43300,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5710,7 +5702,7 @@
    "region": "US",
    "note": "",
    "price": 42800,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5718,7 +5710,7 @@
    "region": "US",
    "note": "",
    "price": 42800,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5726,7 +5718,7 @@
    "region": "US",
    "note": "",
    "price": 54600,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5734,7 +5726,7 @@
    "region": "US",
    "note": "",
    "price": 57700,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5742,7 +5734,7 @@
    "region": "US",
    "note": "",
    "price": 54600,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5750,7 +5742,7 @@
    "region": "US",
    "note": "",
    "price": 53600,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5758,7 +5750,7 @@
    "region": "US",
    "note": "",
    "price": 56200,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5766,7 +5758,7 @@
    "region": "US",
    "note": "",
    "price": 52100,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5774,7 +5766,7 @@
    "region": "US",
    "note": "",
    "price": 52100,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5782,7 +5774,7 @@
    "region": "US",
    "note": "",
    "price": 75200,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5790,7 +5782,7 @@
    "region": "US",
    "note": "",
    "price": 75200,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5798,7 +5790,7 @@
    "region": "US",
    "note": "",
    "price": 80400,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5806,7 +5798,7 @@
    "region": "US",
    "note": "",
    "price": 80400,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5814,7 +5806,7 @@
    "region": "US",
    "note": "",
    "price": 68000,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5822,7 +5814,7 @@
    "region": "US",
    "note": "",
    "price": 68000,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5830,7 +5822,7 @@
    "region": "US",
    "note": "",
    "price": 86600,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5838,7 +5830,7 @@
    "region": "US",
    "note": "",
    "price": 86600,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5846,7 +5838,7 @@
    "region": "US",
    "note": "",
    "price": 79400,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5854,7 +5846,7 @@
    "region": "US",
    "note": "",
    "price": 79900,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5862,7 +5854,7 @@
    "region": "IN",
    "note": "",
    "price": 34000,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5870,7 +5862,7 @@
    "region": "US",
    "note": "",
    "price": 37100,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5878,7 +5870,7 @@
    "region": "IN",
    "note": "",
    "price": 42000,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5886,7 +5878,7 @@
    "region": "IN",
    "note": "",
    "price": 42000,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5894,7 +5886,7 @@
    "region": "US",
    "note": "",
    "price": 58800,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5902,7 +5894,7 @@
    "region": "US",
    "note": "",
    "price": 58800,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5910,23 +5902,23 @@
    "region": "US",
    "note": "",
    "price": 58800,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
    "name": "iPad Mini 7 128 Gray LTE",
    "region": "US",
    "note": "",
-   "price": 71100,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "price": 69100,
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
    "name": "iPad Mini 7 128 Blue LTE",
    "region": "US",
    "note": "",
-   "price": 71100,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "price": 69100,
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5934,7 +5926,7 @@
    "region": "US",
    "note": "",
    "price": 63900,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5942,7 +5934,7 @@
    "region": "US",
    "note": "",
    "price": 63900,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -5950,7 +5942,7 @@
    "region": "US",
    "note": "",
    "price": 63900,
-   "updated": "2026-12-16T16:53:42+00:00"
+   "updated": "2026-12-17T06:40:16+00:00"
   },
   {
    "category": "iPad",
@@ -7982,7 +7974,7 @@
    "region": "",
    "note": "",
    "price": 10100,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -7990,7 +7982,7 @@
    "region": "",
    "note": "",
    "price": 11900,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -7998,7 +7990,7 @@
    "region": "",
    "note": "",
    "price": 16000,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8006,7 +7998,7 @@
    "region": "",
    "note": "",
    "price": 13400,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8014,7 +8006,7 @@
    "region": "",
    "note": "",
    "price": 19100,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8022,7 +8014,7 @@
    "region": "US",
    "note": "",
    "price": 56200,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8030,15 +8022,15 @@
    "region": "US",
    "note": "",
    "price": 55200,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
    "name": "AirPods Max 2026 Orange",
    "region": "US",
    "note": "",
-   "price": 52600,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "price": 48500,
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8046,7 +8038,7 @@
    "region": "US",
    "note": "",
    "price": 53100,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8054,7 +8046,7 @@
    "region": "US",
    "note": "",
    "price": 56700,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "AirPods",
@@ -8062,7 +8054,7 @@
    "region": "US",
    "note": "",
    "price": 41200,
-   "updated": "2026-12-16T16:52:41+00:00"
+   "updated": "2026-12-17T07:19:15+00:00"
   },
   {
    "category": "Смартфоны",
@@ -11250,6 +11242,30 @@
   },
   {
    "category": "Планшеты",
+   "name": "Amazon Kindle Colorsoft Signature Edition 32GB (Metallic Black)",
+   "region": "",
+   "note": "",
+   "price": 36600,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Планшеты",
+   "name": "Amazon Kindle PaperWhite 12 Signature Edition 32GB (Metallic Black)",
+   "region": "",
+   "note": "",
+   "price": 25300,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Планшеты",
+   "name": "Amazon Kindle PaperWhite 12 Signature Edition 32GB (Metallic Raspberry)",
+   "region": "",
+   "note": "",
+   "price": 25300,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Планшеты",
    "name": "Redmi Pad 2 9.7\" 4/64 4G Gray",
    "region": "RU",
    "note": "",
@@ -11639,30 +11655,6 @@
    "note": "",
    "price": 46900,
    "updated": "2026-12-16T16:43:05+00:00"
-  },
-  {
-   "category": "Планшеты",
-   "name": "Amazon Kindle Colorsoft Signature Edition 32GB (Metallic Black)",
-   "region": "",
-   "note": "",
-   "price": 36600,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Планшеты",
-   "name": "Amazon Kindle PaperWhite 12 Signature Edition 32GB (Metallic Black)",
-   "region": "",
-   "note": "",
-   "price": 25300,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Планшеты",
-   "name": "Amazon Kindle PaperWhite 12 Signature Edition 32GB (Metallic Raspberry)",
-   "region": "",
-   "note": "",
-   "price": 25300,
-   "updated": "2026-12-16T16:41:29+00:00"
   },
   {
    "category": "Планшеты",
@@ -18494,7 +18486,7 @@
    "region": "",
    "note": "",
    "price": 11700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18502,7 +18494,7 @@
    "region": "",
    "note": "",
    "price": 11800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18510,7 +18502,7 @@
    "region": "",
    "note": "",
    "price": 11900,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18518,7 +18510,7 @@
    "region": "",
    "note": "",
    "price": 12400,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18526,7 +18518,7 @@
    "region": "",
    "note": "",
    "price": 15000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18534,7 +18526,7 @@
    "region": "",
    "note": "",
    "price": 15500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18542,7 +18534,7 @@
    "region": "",
    "note": "",
    "price": 31500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18550,7 +18542,7 @@
    "region": "",
    "note": "",
    "price": 23200,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18558,7 +18550,7 @@
    "region": "",
    "note": "",
    "price": 19500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18566,7 +18558,7 @@
    "region": "",
    "note": "",
    "price": 22200,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18574,7 +18566,7 @@
    "region": "",
    "note": "",
    "price": 21700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18582,7 +18574,7 @@
    "region": "",
    "note": "",
    "price": 21700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18590,7 +18582,7 @@
    "region": "",
    "note": "",
    "price": 22700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18598,7 +18590,7 @@
    "region": "",
    "note": "",
    "price": 21700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -18606,7 +18598,7 @@
    "region": "",
    "note": "",
    "price": 21700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Часы и браслеты",
@@ -21442,19 +21434,11 @@
   },
   {
    "category": "Фото и видео",
-   "name": "Яндекс IP-камера",
-   "region": "RU",
-   "note": "",
-   "price": 5700,
-   "updated": "2026-12-16T16:42:41+00:00"
-  },
-  {
-   "category": "Фото и видео",
    "name": "Фотоаппараты Nikon D850 Body",
    "region": "",
    "note": "",
    "price": 144200,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21462,7 +21446,7 @@
    "region": "",
    "note": "",
    "price": 99400,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21470,7 +21454,7 @@
    "region": "",
    "note": "",
    "price": 101000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21478,7 +21462,7 @@
    "region": "",
    "note": "",
    "price": 183900,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21486,7 +21470,7 @@
    "region": "",
    "note": "",
    "price": 35100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21494,7 +21478,7 @@
    "region": "",
    "note": "",
    "price": 57200,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21502,7 +21486,7 @@
    "region": "",
    "note": "",
    "price": 129300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21510,7 +21494,7 @@
    "region": "",
    "note": "",
    "price": 55700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21518,7 +21502,7 @@
    "region": "",
    "note": "",
    "price": 54600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21526,7 +21510,7 @@
    "region": "",
    "note": "",
    "price": 73700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21534,7 +21518,7 @@
    "region": "",
    "note": "",
    "price": 9800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21542,7 +21526,7 @@
    "region": "",
    "note": "",
    "price": 9800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21550,7 +21534,7 @@
    "region": "",
    "note": "",
    "price": 10300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21558,7 +21542,7 @@
    "region": "",
    "note": "",
    "price": 144800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21566,7 +21550,7 @@
    "region": "",
    "note": "",
    "price": 125700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21574,7 +21558,7 @@
    "region": "",
    "note": "",
    "price": 88600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21582,7 +21566,7 @@
    "region": "",
    "note": "",
    "price": 48500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21590,7 +21574,7 @@
    "region": "",
    "note": "",
    "price": 54100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21598,7 +21582,7 @@
    "region": "",
    "note": "",
    "price": 48400,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21606,7 +21590,7 @@
    "region": "",
    "note": "",
    "price": 54500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21614,7 +21598,7 @@
    "region": "",
    "note": "",
    "price": 56700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21622,7 +21606,7 @@
    "region": "",
    "note": "",
    "price": 62900,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21630,7 +21614,7 @@
    "region": "",
    "note": "",
    "price": 70100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21638,7 +21622,7 @@
    "region": "",
    "note": "",
    "price": 76800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21646,7 +21630,7 @@
    "region": "",
    "note": "",
    "price": 70100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21654,7 +21638,7 @@
    "region": "",
    "note": "",
    "price": 77300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21662,7 +21646,7 @@
    "region": "",
    "note": "",
    "price": 77300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21670,7 +21654,7 @@
    "region": "",
    "note": "",
    "price": 86100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21678,7 +21662,7 @@
    "region": "",
    "note": "",
    "price": 10300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21686,31 +21670,31 @@
    "region": "",
    "note": "",
    "price": 14000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro 4K",
    "region": "",
    "note": "",
-   "price": 19600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 21700,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro Max 360",
    "region": "",
    "note": "",
-   "price": 32500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 34000,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro Max 2",
    "region": "",
    "note": "",
-   "price": 35100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 36600,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21718,47 +21702,47 @@
    "region": "",
    "note": "",
    "price": 58200,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro Hero 12",
    "region": "",
    "note": "",
-   "price": 27300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 29900,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro Hero 12 (кейс + SanDisk 64GB)",
    "region": "",
    "note": "",
-   "price": 28400,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 32000,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro HERO13",
    "region": "",
    "note": "",
-   "price": 34000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 35600,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro HERO 13 Accessory Bundle",
    "region": "",
    "note": "",
-   "price": 44300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 47400,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
    "name": "GoPro HERO 13 Creator Edition",
    "region": "",
    "note": "",
-   "price": 54600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "price": 57700,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21766,7 +21750,7 @@
    "region": "",
    "note": "",
    "price": 14000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21774,7 +21758,7 @@
    "region": "",
    "note": "",
    "price": 4700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21782,7 +21766,7 @@
    "region": "",
    "note": "",
    "price": 9300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21790,7 +21774,7 @@
    "region": "",
    "note": "",
    "price": 11400,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21798,7 +21782,7 @@
    "region": "",
    "note": "",
    "price": 20100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21806,7 +21790,7 @@
    "region": "",
    "note": "",
    "price": 19600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21814,7 +21798,7 @@
    "region": "",
    "note": "",
    "price": 21700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21822,7 +21806,7 @@
    "region": "",
    "note": "",
    "price": 30800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21830,7 +21814,7 @@
    "region": "",
    "note": "",
    "price": 17600,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21838,7 +21822,7 @@
    "region": "",
    "note": "",
    "price": 16500,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21846,7 +21830,7 @@
    "region": "",
    "note": "",
    "price": 3900,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21854,7 +21838,7 @@
    "region": "",
    "note": "",
    "price": 15000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21862,7 +21846,7 @@
    "region": "",
    "note": "",
    "price": 9700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21870,7 +21854,7 @@
    "region": "",
    "note": "",
    "price": 9700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21878,7 +21862,7 @@
    "region": "",
    "note": "",
    "price": 3000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Фото и видео",
@@ -21886,7 +21870,15 @@
    "region": "",
    "note": "",
    "price": 1900,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Фото и видео",
+   "name": "Яндекс IP-камера",
+   "region": "RU",
+   "note": "",
+   "price": 5700,
+   "updated": "2026-12-16T16:42:41+00:00"
   },
   {
    "category": "Фото и видео",
@@ -22658,6 +22650,78 @@
   },
   {
    "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Flex Crimson Magenta",
+   "region": "",
+   "note": "",
+   "price": 22200,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Flex Oxidate Green",
+   "region": "",
+   "note": "",
+   "price": 24300,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Flex Neptune Blue",
+   "region": "",
+   "note": "",
+   "price": 24300,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano Gen5 Graphite",
+   "region": "",
+   "note": "",
+   "price": 23200,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano X Pastel Pink",
+   "region": "",
+   "note": "",
+   "price": 16000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano X Onyx Black",
+   "region": "",
+   "note": "",
+   "price": 16000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano X Emerald Green",
+   "region": "",
+   "note": "",
+   "price": 16000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano X Amethyst Purple",
+   "region": "",
+   "note": "",
+   "price": 16000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
+   "name": "Криптокошелек Ledger Nano S Plus Matte Black",
+   "region": "",
+   "note": "",
+   "price": 11400,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Гаджеты",
    "name": "Яндекс Дропс Black",
    "region": "RU",
    "note": "",
@@ -22711,78 +22775,6 @@
    "note": "",
    "price": 2600,
    "updated": "2026-12-16T16:42:41+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Flex Crimson Magenta",
-   "region": "",
-   "note": "",
-   "price": 22200,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Flex Oxidate Green",
-   "region": "",
-   "note": "",
-   "price": 24300,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Flex Neptune Blue",
-   "region": "",
-   "note": "",
-   "price": 24300,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano Gen5 Graphite",
-   "region": "",
-   "note": "",
-   "price": 23200,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano X Pastel Pink",
-   "region": "",
-   "note": "",
-   "price": 16000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano X Onyx Black",
-   "region": "",
-   "note": "",
-   "price": 16000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano X Emerald Green",
-   "region": "",
-   "note": "",
-   "price": 16000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano X Amethyst Purple",
-   "region": "",
-   "note": "",
-   "price": 16000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Гаджеты",
-   "name": "Криптокошелек Ledger Nano S Plus Matte Black",
-   "region": "",
-   "note": "",
-   "price": 11400,
-   "updated": "2026-12-16T16:41:29+00:00"
   },
   {
    "category": "Гаджеты",
@@ -23263,6 +23255,30 @@
    "note": "",
    "price": 34900,
    "updated": "2026-11-25T10:05:11+00:00"
+  },
+  {
+   "category": "Красота и уход",
+   "name": "Medicube pro x2 Pink",
+   "region": "",
+   "note": "",
+   "price": 17000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Красота и уход",
+   "name": "Medicube pro x2 white",
+   "region": "",
+   "note": "",
+   "price": 17000,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Красота и уход",
+   "name": "Маска Dreame Chrona Pro Photon Anti-Aging Skincare Mask",
+   "region": "",
+   "note": "",
+   "price": 22100,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Красота и уход",
@@ -24479,30 +24495,6 @@
    "note": "",
    "price": 3700,
    "updated": "2026-12-16T16:49:19+00:00"
-  },
-  {
-   "category": "Красота и уход",
-   "name": "Medicube pro x2 Pink",
-   "region": "",
-   "note": "",
-   "price": 17000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Красота и уход",
-   "name": "Medicube pro x2 white",
-   "region": "",
-   "note": "",
-   "price": 17000,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Красота и уход",
-   "name": "Маска Dreame Chrona Pro Photon Anti-Aging Skincare Mask",
-   "region": "",
-   "note": "",
-   "price": 22100,
-   "updated": "2026-12-16T16:41:29+00:00"
   },
   {
    "category": "Красота и уход",
@@ -28514,19 +28506,11 @@
   },
   {
    "category": "Накопители",
-   "name": "Intel Ultra 7 150U SSD 16\" 1920×1200 Intel Graphics Windows 11 Home Microsoft Surface Pro 13 2026 Platinum",
-   "region": "",
-   "note": "",
-   "price": 137000,
-   "updated": "2026-12-16T16:42:24+00:00"
-  },
-  {
-   "category": "Накопители",
    "name": "Внешний накопитель SanDisk Portable SSD (1 ТБ)",
    "region": "",
    "note": "",
    "price": 22700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28534,7 +28518,7 @@
    "region": "",
    "note": "",
    "price": 32000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28542,7 +28526,7 @@
    "region": "",
    "note": "",
    "price": 22700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28550,7 +28534,7 @@
    "region": "",
    "note": "",
    "price": 32000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28558,7 +28542,7 @@
    "region": "",
    "note": "",
    "price": 56700,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28566,7 +28550,7 @@
    "region": "",
    "note": "",
    "price": 60800,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28574,7 +28558,7 @@
    "region": "",
    "note": "",
    "price": 7300,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28582,7 +28566,7 @@
    "region": "",
    "note": "",
    "price": 9100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28590,7 +28574,7 @@
    "region": "",
    "note": "",
    "price": 14000,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Накопители",
@@ -28598,7 +28582,15 @@
    "region": "",
    "note": "",
    "price": 19100,
-   "updated": "2026-12-16T16:41:29+00:00"
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Накопители",
+   "name": "Intel Ultra 7 150U SSD 16\" 1920×1200 Intel Graphics Windows 11 Home Microsoft Surface Pro 13 2026 Platinum",
+   "region": "",
+   "note": "",
+   "price": 137000,
+   "updated": "2026-12-16T16:42:24+00:00"
   },
   {
    "category": "Накопители",
@@ -29406,7 +29398,87 @@
    "region": "",
    "note": "",
    "price": 2100,
-   "updated": "2026-12-16T18:52:17+00:00"
+   "updated": "2026-12-17T07:19:29+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "20W Deppa - 900₽ 25W Deppa",
+   "region": "",
+   "note": "",
+   "price": 1400,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "20W Deppa - 900₽ 33W Deppa",
+   "region": "",
+   "note": "",
+   "price": 1900,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "20W Deppa - 900₽ 45W Deppa",
+   "region": "",
+   "note": "",
+   "price": 2100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "20W Deppa - 900₽ 65W Deppa",
+   "region": "",
+   "note": "",
+   "price": 3100,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Зарядка Apple Мультипорт USB-C to Digital MUF82",
+   "region": "",
+   "note": "",
+   "price": 6200,
+   "updated": "2026-12-17T07:19:15+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Plaud Note Pin S Silver",
+   "region": "",
+   "note": "",
+   "price": 19100,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Plaud Note Pin S Black",
+   "region": "",
+   "note": "",
+   "price": 19100,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Plaud Note ChatGPT AI Voice Recorder Starlight",
+   "region": "",
+   "note": "",
+   "price": 13400,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Plaud Note Pro 64gb silver",
+   "region": "",
+   "note": "",
+   "price": 16500,
+   "updated": "2026-12-17T07:00:54+00:00"
+  },
+  {
+   "category": "Другое",
+   "name": "Plaud Note Pro 64gb black",
+   "region": "",
+   "note": "",
+   "price": 16200,
+   "updated": "2026-12-17T07:00:54+00:00"
   },
   {
    "category": "Другое",
@@ -29498,46 +29570,6 @@
   },
   {
    "category": "Другое",
-   "name": "20W Deppa - 900₽ 25W Deppa",
-   "region": "",
-   "note": "",
-   "price": 1400,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "20W Deppa - 900₽ 33W Deppa",
-   "region": "",
-   "note": "",
-   "price": 1900,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "20W Deppa - 900₽ 45W Deppa",
-   "region": "",
-   "note": "",
-   "price": 2100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "20W Deppa - 900₽ 65W Deppa",
-   "region": "",
-   "note": "",
-   "price": 3100,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Зарядка Apple Мультипорт USB-C to Digital MUF82",
-   "region": "",
-   "note": "",
-   "price": 6200,
-   "updated": "2026-12-16T16:52:41+00:00"
-  },
-  {
-   "category": "Другое",
    "name": "Samsung Earphones Type-C Black",
    "region": "",
    "note": "",
@@ -29583,46 +29615,6 @@
    "note": "",
    "price": 150400,
    "updated": "2026-12-16T16:41:58+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Plaud Note Pin S Silver",
-   "region": "",
-   "note": "",
-   "price": 19100,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Plaud Note Pin S Black",
-   "region": "",
-   "note": "",
-   "price": 19100,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Plaud Note ChatGPT AI Voice Recorder Starlight",
-   "region": "",
-   "note": "",
-   "price": 13400,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Plaud Note Pro 64gb silver",
-   "region": "",
-   "note": "",
-   "price": 16500,
-   "updated": "2026-12-16T16:41:29+00:00"
-  },
-  {
-   "category": "Другое",
-   "name": "Plaud Note Pro 64gb black",
-   "region": "",
-   "note": "",
-   "price": 16200,
-   "updated": "2026-12-16T16:41:29+00:00"
   },
   {
    "category": "Другое",
