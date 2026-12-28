@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-27T21:24+00:00",
+ "updated": "2026-12-28T01:38+00:00",
  "count": 3430,
  "stats": {
   "posts": 100,
@@ -8,6 +8,30 @@
   "without_text": 2
  },
  "items": [
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Studio Display Nano Glass VESA Mount Adapter MYJL3",
+   "region": "RU",
+   "note": "",
+   "price": 224600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Studio Display Standart Glass VESA Mount Adapter | MYJH3",
+   "region": "RU",
+   "note": "",
+   "price": 216300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Чехлы и аксессуары",
+   "name": "Apple VESA Mount Adapter | MX5M3",
+   "region": "RU",
+   "note": "",
+   "price": 40200,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
   {
    "category": "Чехлы и аксессуары",
    "name": "USB-C to MagSafe 3 Cable (2 m) Silver",
@@ -423,30 +447,6 @@
    "note": "",
    "price": 8300,
    "updated": "2026-12-27T19:54:08+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Studio Display Nano Glass VESA Mount Adapter MYJL3",
-   "region": "RU",
-   "note": "",
-   "price": 214300,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Studio Display Standart Glass VESA Mount Adapter | MYJH3",
-   "region": "RU",
-   "note": "",
-   "price": 206000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Чехлы и аксессуары",
-   "name": "Apple VESA Mount Adapter | MX5M3",
-   "region": "RU",
-   "note": "",
-   "price": 40200,
-   "updated": "2026-12-27T19:44:24+00:00"
   },
   {
    "category": "Чехлы и аксессуары",
@@ -3026,6 +3026,902 @@
   },
   {
    "category": "Mac",
+   "name": "MHQK4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 16GB, 256GB)",
+   "region": "US",
+   "note": "",
+   "price": 84500,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "MHQL4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 16GB, 512GB)",
+   "region": "US",
+   "note": "",
+   "price": 101000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "MHQM4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 24GB, 512GB)",
+   "region": "US",
+   "note": "",
+   "price": 136000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "MHL64 Mac Studio Silver (M5 Max, 18 CPU, 32 GPU, 36GB 512GB)",
+   "region": "US",
+   "note": "",
+   "price": 249300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1U4000EFMac Studio M5 Max 128GB 1TB",
+   "region": "US",
+   "note": "",
+   "price": 628300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "MHL74 Mac Studio M5 Ultra 96GB 1TB",
+   "region": "AE",
+   "note": "",
+   "price": 705600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1U50005FMac Studio M5 Ultra 256GB 1TB",
+   "region": "GB",
+   "note": "",
+   "price": 1369900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 24GB/1TB SSD",
+   "region": "",
+   "note": "",
+   "price": 220500,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 24GB/2TB SSD",
+   "region": "",
+   "note": "",
+   "price": 242100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1UD0009T]- Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/1TB SSD/10Gbe",
+   "region": "",
+   "note": "",
+   "price": 284300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/2TB SSD",
+   "region": "",
+   "note": "",
+   "price": 315200,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/2TB SSD/10Gbe",
+   "region": "",
+   "note": "",
+   "price": 328600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1UD0009J]- Mac Mini M5 Pro 2026 18C CPU / 20 GPU / 48GB/512GB SSD/10Gbe",
+   "region": "",
+   "note": "",
+   "price": 264800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 2026 18C CPU / 20 GPU / 48GB/2TB SSD/10Gbe",
+   "region": "",
+   "note": "",
+   "price": 339900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M5 Pro 64 /1TB Silver",
+   "region": "",
+   "note": "",
+   "price": 365700,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M4 (16/256)",
+   "region": "US",
+   "note": "",
+   "price": 75200,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M4 (16/512)",
+   "region": "US",
+   "note": "",
+   "price": 80400,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M4 (24/512)",
+   "region": "US",
+   "note": "",
+   "price": 131900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1CF00099Mac Mini (M4, 10 CPU, 10 GPU, 16GB, 1TB)",
+   "region": "US",
+   "note": "",
+   "price": 102500,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Z1JX00065 Mac Mini (M4, 10 CPU, 10 GPU, 24GB, 1TB)",
+   "region": "US",
+   "note": "",
+   "price": 160200,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M4 Pro (24/512)",
+   "region": "US",
+   "note": "",
+   "price": 154500,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Mac Mini M4 Pro 14/20/48GB/1TB/1 TB",
+   "region": "LR",
+   "note": "",
+   "price": 302400,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display 2026 (Standard glass, tilt)",
+   "region": "RU",
+   "note": "",
+   "price": 172600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display 2026 (Standard glass, tilt & height)",
+   "region": "US",
+   "note": "",
+   "price": 223000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display 2026 (Standard glass, tilt & height)",
+   "region": "RU",
+   "note": "",
+   "price": 233900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display 2026 (Nano-texture glass, tilt & height)",
+   "region": "RU",
+   "note": "",
+   "price": 277100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display XDR 2026 (Nano-texture glass, tilt & height)",
+   "region": "RU",
+   "note": "",
+   "price": 406900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display Standart Glass Tilt Stand | MYJG3R",
+   "region": "RU",
+   "note": "",
+   "price": 205000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display Nano Glass Tilt Stand | MYJK3",
+   "region": "RU",
+   "note": "",
+   "price": 219400,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Studio Display Nano Glass Tilt Stand | MMYW3",
+   "region": "US",
+   "note": "",
+   "price": 216300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Apple Pro Display XDR 32 Standard Glass | MYLH3",
+   "region": "RU",
+   "note": "",
+   "price": 623200,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "Apple Pro Stand | MX5N3",
+   "region": "RU",
+   "note": "",
+   "price": 131900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (10/10/16/256) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 188000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (10/10/16/256) Blue",
+   "region": "HK",
+   "note": "",
+   "price": 188000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (10/10/16/256) Pink",
+   "region": "HK",
+   "note": "",
+   "price": 188000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/256) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 210700,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/256) Blue",
+   "region": "HK",
+   "note": "",
+   "price": 210700,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/256) Green",
+   "region": "HK",
+   "note": "",
+   "price": 210700,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/512) Blue",
+   "region": "HK",
+   "note": "",
+   "price": 223000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/512) Green",
+   "region": "HK",
+   "note": "",
+   "price": 223000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/16/512) Pink",
+   "region": "HK",
+   "note": "",
+   "price": 223000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/24/512) Blue",
+   "region": "HK",
+   "note": "",
+   "price": 260100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M6 (12/12/24/512) Pink",
+   "region": "HK",
+   "note": "",
+   "price": 260100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/256) Green",
+   "region": "RU",
+   "note": "",
+   "price": 162800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/256) Orange Рус",
+   "region": "SG",
+   "note": "",
+   "price": 162800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/256) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 162800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/256) Yellow Рус",
+   "region": "SG",
+   "note": "",
+   "price": 162800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/256) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 162800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Silver",
+   "region": "US",
+   "note": "",
+   "price": 180800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Green",
+   "region": "RU",
+   "note": "",
+   "price": 174600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Orange Рус",
+   "region": "SG",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Yellow Рус",
+   "region": "SG",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Yellow",
+   "region": "RU",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Pink",
+   "region": "RU",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Purple Рус",
+   "region": "SG",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/256) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 181800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/512) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 184900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/512) Silver",
+   "region": "RU",
+   "note": "",
+   "price": 184900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/512) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 184900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (8/8/16/512) Green",
+   "region": "RU",
+   "note": "",
+   "price": 184900,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Silver Рус",
+   "region": "SG",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Blue Рус",
+   "region": "SG",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Green Рус",
+   "region": "SG",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Green",
+   "region": "RU",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Yellow Рус",
+   "region": "SG",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Yellow",
+   "region": "RU",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Pink",
+   "region": "RU",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Purple Рус",
+   "region": "SG",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/512) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 204000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/1Tb) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 230300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/1Tb) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 231300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/1Tb) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 231300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/16/1Tb) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 231300,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Silver Рус",
+   "region": "SG",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Silver",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Green",
+   "region": "HK",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Green Рус",
+   "region": "SG",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Green",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Yellow Рус",
+   "region": "SG",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Yellow",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Pink",
+   "region": "HK",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Pink Рус",
+   "region": "SG",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Pink",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Purple Рус",
+   "region": "SG",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/512) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 226100,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Silver",
+   "region": "US",
+   "note": "",
+   "price": 248800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 249800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Green",
+   "region": "RU",
+   "note": "",
+   "price": 249800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 249800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Yellow",
+   "region": "RU",
+   "note": "",
+   "price": 249800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/24/1Tb) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 249800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 241600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Silver",
+   "region": "RU",
+   "note": "",
+   "price": 242600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 242600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Green",
+   "region": "RU",
+   "note": "",
+   "price": 242600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Yellow",
+   "region": "RU",
+   "note": "",
+   "price": 242600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/512) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 242600,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/1Tb) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 272000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/1Tb) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 272000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/1Tb) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 272000,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Silver",
+   "region": "HK",
+   "note": "",
+   "price": 316800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Silver",
+   "region": "RU",
+   "note": "",
+   "price": 317800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Blue",
+   "region": "HK",
+   "note": "",
+   "price": 316800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Blue",
+   "region": "RU",
+   "note": "",
+   "price": 317800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Green",
+   "region": "RU",
+   "note": "",
+   "price": 317800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Orange",
+   "region": "HK",
+   "note": "",
+   "price": 316800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Orange",
+   "region": "RU",
+   "note": "",
+   "price": 317800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
+   "name": "iMac M4 (10/10/32/2Tb) Purple",
+   "region": "RU",
+   "note": "",
+   "price": 317800,
+   "updated": "2026-12-27T21:31:19+00:00"
+  },
+  {
+   "category": "Mac",
    "name": "MacBook Air NEO (8/256) Indigo",
    "region": "HK, US",
    "note": "",
@@ -3823,902 +4719,6 @@
    "note": "",
    "price": 457400,
    "updated": "2026-12-27T19:44:49+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "MHQK4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 16GB, 256GB)",
-   "region": "US",
-   "note": "",
-   "price": 84500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "MHQL4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 16GB, 512GB)",
-   "region": "US",
-   "note": "",
-   "price": 101000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "MHQM4 Mac Mini Silver (M6, 12 CPU, 12 GPU, 24GB, 512GB)",
-   "region": "US",
-   "note": "",
-   "price": 136000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "MHL64 Mac Studio Silver (M5 Max, 18 CPU, 32 GPU, 36GB 512GB)",
-   "region": "US",
-   "note": "",
-   "price": 249300,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1U4000EFMac Studio M5 Max 128GB 1TB",
-   "region": "US",
-   "note": "",
-   "price": 628300,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "MHL74 Mac Studio M5 Ultra 96GB 1TB",
-   "region": "AE",
-   "note": "",
-   "price": 705600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1U50005FMac Studio M5 Ultra 256GB 1TB",
-   "region": "GB",
-   "note": "",
-   "price": 1369900,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 24GB/1TB SSD",
-   "region": "",
-   "note": "",
-   "price": 220500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 24GB/2TB SSD",
-   "region": "",
-   "note": "",
-   "price": 242100,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1UD0009T]- Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/1TB SSD/10Gbe",
-   "region": "",
-   "note": "",
-   "price": 284300,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/2TB SSD",
-   "region": "",
-   "note": "",
-   "price": 315200,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 2026 15C CPU / 16 GPU / 48GB/2TB SSD/10Gbe",
-   "region": "",
-   "note": "",
-   "price": 328600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1UD0009J]- Mac Mini M5 Pro 2026 18C CPU / 20 GPU / 48GB/512GB SSD/10Gbe",
-   "region": "",
-   "note": "",
-   "price": 264800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 2026 18C CPU / 20 GPU / 48GB/2TB SSD/10Gbe",
-   "region": "",
-   "note": "",
-   "price": 339900,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M5 Pro 64 /1TB Silver",
-   "region": "",
-   "note": "",
-   "price": 365700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M4 (16/256)",
-   "region": "US",
-   "note": "",
-   "price": 75200,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M4 (16/512)",
-   "region": "US",
-   "note": "",
-   "price": 80400,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M4 (24/512)",
-   "region": "US",
-   "note": "",
-   "price": 131900,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1CF00099Mac Mini (M4, 10 CPU, 10 GPU, 16GB, 1TB)",
-   "region": "US",
-   "note": "",
-   "price": 102500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Z1JX00065 Mac Mini (M4, 10 CPU, 10 GPU, 24GB, 1TB)",
-   "region": "US",
-   "note": "",
-   "price": 160200,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M4 Pro (24/512)",
-   "region": "US",
-   "note": "",
-   "price": 154500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Mac Mini M4 Pro 14/20/48GB/1TB/1 TB",
-   "region": "LR",
-   "note": "",
-   "price": 302400,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display 2026 (Standard glass, tilt)",
-   "region": "RU",
-   "note": "",
-   "price": 172600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display 2026 (Standard glass, tilt & height)",
-   "region": "US",
-   "note": "",
-   "price": 212700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display 2026 (Standard glass, tilt & height)",
-   "region": "RU",
-   "note": "",
-   "price": 213300,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display 2026 (Nano-texture glass, tilt & height)",
-   "region": "RU",
-   "note": "",
-   "price": 244200,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display XDR 2026 (Nano-texture glass, tilt & height)",
-   "region": "RU",
-   "note": "",
-   "price": 376000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display Standart Glass Tilt Stand | MYJG3R",
-   "region": "RU",
-   "note": "",
-   "price": 194700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display Nano Glass Tilt Stand | MYJK3",
-   "region": "RU",
-   "note": "",
-   "price": 209100,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Studio Display Nano Glass Tilt Stand | MMYW3",
-   "region": "US",
-   "note": "",
-   "price": 206000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Apple Pro Display XDR 32 Standard Glass | MYLH3",
-   "region": "RU",
-   "note": "",
-   "price": 623200,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "Apple Pro Stand | MX5N3",
-   "region": "RU",
-   "note": "",
-   "price": 131900,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (10/10/16/256) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 177700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (10/10/16/256) Blue",
-   "region": "HK",
-   "note": "",
-   "price": 177700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (10/10/16/256) Pink",
-   "region": "HK",
-   "note": "",
-   "price": 177700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/256) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 200400,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/256) Blue",
-   "region": "HK",
-   "note": "",
-   "price": 200400,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/256) Green",
-   "region": "HK",
-   "note": "",
-   "price": 200400,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/512) Blue",
-   "region": "HK",
-   "note": "",
-   "price": 212700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/512) Green",
-   "region": "HK",
-   "note": "",
-   "price": 212700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/16/512) Pink",
-   "region": "HK",
-   "note": "",
-   "price": 212700,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/24/512) Blue",
-   "region": "HK",
-   "note": "",
-   "price": 239500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M6 (12/12/24/512) Pink",
-   "region": "HK",
-   "note": "",
-   "price": 239500,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/256) Green",
-   "region": "RU",
-   "note": "",
-   "price": 157600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/256) Orange Рус",
-   "region": "SG",
-   "note": "",
-   "price": 157600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/256) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 157600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/256) Yellow Рус",
-   "region": "SG",
-   "note": "",
-   "price": 157600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/256) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 157600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Silver",
-   "region": "US",
-   "note": "",
-   "price": 173600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Green",
-   "region": "RU",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Orange Рус",
-   "region": "SG",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Yellow Рус",
-   "region": "SG",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Yellow",
-   "region": "RU",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Pink",
-   "region": "RU",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Purple Рус",
-   "region": "SG",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/256) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 174600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/512) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 179800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/512) Silver",
-   "region": "RU",
-   "note": "",
-   "price": 180800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/512) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 180800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (8/8/16/512) Green",
-   "region": "RU",
-   "note": "",
-   "price": 180800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Silver Рус",
-   "region": "SG",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Blue Рус",
-   "region": "SG",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Green Рус",
-   "region": "SG",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Green",
-   "region": "RU",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Yellow Рус",
-   "region": "SG",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Yellow",
-   "region": "RU",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Pink",
-   "region": "RU",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Purple Рус",
-   "region": "SG",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/512) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 197800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/1Tb) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 223000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/1Tb) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 224100,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/1Tb) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 224100,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/16/1Tb) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 224100,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Silver Рус",
-   "region": "SG",
-   "note": "",
-   "price": 220000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Silver",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Green",
-   "region": "HK",
-   "note": "",
-   "price": 220000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Green Рус",
-   "region": "SG",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Green",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Yellow Рус",
-   "region": "SG",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Yellow",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Pink",
-   "region": "HK",
-   "note": "",
-   "price": 220000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Pink Рус",
-   "region": "SG",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Pink",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Purple Рус",
-   "region": "SG",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/512) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 221000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Silver",
-   "region": "US",
-   "note": "",
-   "price": 248800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 249800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Green",
-   "region": "RU",
-   "note": "",
-   "price": 249800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 249800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Yellow",
-   "region": "RU",
-   "note": "",
-   "price": 249800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/24/1Tb) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 249800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 241600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Silver",
-   "region": "RU",
-   "note": "",
-   "price": 242600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 242600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Green",
-   "region": "RU",
-   "note": "",
-   "price": 242600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Yellow",
-   "region": "RU",
-   "note": "",
-   "price": 242600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/512) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 242600,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/1Tb) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 272000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/1Tb) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 272000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/1Tb) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 272000,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Silver",
-   "region": "HK",
-   "note": "",
-   "price": 316800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Silver",
-   "region": "RU",
-   "note": "",
-   "price": 317800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Blue",
-   "region": "HK",
-   "note": "",
-   "price": 316800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Blue",
-   "region": "RU",
-   "note": "",
-   "price": 317800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Green",
-   "region": "RU",
-   "note": "",
-   "price": 317800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Orange",
-   "region": "HK",
-   "note": "",
-   "price": 316800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Orange",
-   "region": "RU",
-   "note": "",
-   "price": 317800,
-   "updated": "2026-12-27T19:44:24+00:00"
-  },
-  {
-   "category": "Mac",
-   "name": "iMac M4 (10/10/32/2Tb) Purple",
-   "region": "RU",
-   "note": "",
-   "price": 317800,
-   "updated": "2026-12-27T19:44:24+00:00"
   },
   {
    "category": "Mac",
